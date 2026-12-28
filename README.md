@@ -33,7 +33,8 @@ Turned off, they only appear when you overreach.
 | Red Sausages | Sausage Fingers |
 | --- | --- |
 | ![Red Sausages](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/red-sausages.gif) | ![Sausage Fingers](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/sausage-fingers.gif) |
-| ![Red Sausages, first person](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/fps-red-sausage-flex.gif) | ![Sausage Fingers, first person](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/fps-sausage-flex.gif) |
+
+![Red Sausages and Sausage Fingers, first person](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/fps-sausage-flex-both.gif)
 
 ### Gloves on the body
 ![Gloves on a player body](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/gloves-on-body.gif)
