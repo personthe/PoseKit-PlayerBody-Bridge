@@ -2,13 +2,13 @@
 
 Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand poses work on the hands of [H3MP](https://thunderstore.io/c/h3vr/p/VIP/H3MP/) custom player bodies.
 
-**[Download 1.1.0](PoseKit_PlayerBody_Bridge-1.1.0.zip?raw=true)**
+**[Download 1.2.7](PoseKit_PlayerBody_Bridge-1.2.7.zip?raw=true)**
 
 ## Features
 - PoseKit poses on your body's own hands
 - Each body keeps its own hand size and sleeves
 - Items without a pose use the game's normal grip
-- Optional tan gloves, blended into your arms, with any PoseKit skin or Sausage Fingers
+- Optional tan gloves, blended into your arms, with any PoseKit skin, Sausage Fingers or Red Sausages
 - Hand cursors, on or off
 
 ## Gallery
@@ -29,6 +29,14 @@ Turned off, they only appear when you overreach.
 | --- | --- | --- |
 | ![Fingerless gloves](https://i.imgur.com/7veVlRB.png) | ![Tan gloves](https://i.imgur.com/8qFDbie.png) | ![Gloves in motion](https://i.imgur.com/UcxeexF.gif) |
 
+### Sausage hands
+| Red Sausages | Sausage Fingers |
+| --- | --- |
+| ![Red Sausages](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/red-sausages.gif) | ![Sausage Fingers](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/sausage-fingers.gif) |
+
+### Gloves on the body
+![Gloves on a player body](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/gloves-on-body.gif)
+
 ### Body menu, before and after
 ![Body menu before and after](https://i.imgur.com/M49R0Fg.png)
 
@@ -39,7 +47,7 @@ Equip a player body, then open the wrist menu > **Body**.
 | --- | --- | --- |
 | Glove poses | On | Poses your body's hands |
 | Tan gloves | Off | Wears the gloves over your body |
-| Skin | | PoseKit glove skin or Sausage Fingers |
+| Skin | | PoseKit glove skin, Sausage Fingers or Red Sausages |
 | Hand cursors | On | Shows the hand spheres |
 | Steady wrist | On | Pistol magazines don't turn your wrist |
 
