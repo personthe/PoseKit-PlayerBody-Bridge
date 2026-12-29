@@ -2,7 +2,7 @@
 
 Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand poses work on the hands of [H3MP](https://thunderstore.io/c/h3vr/p/VIP/H3MP/) custom player bodies.
 
-**[Download 1.3.0](PoseKit_PlayerBody_Bridge-1.3.0.zip?raw=true)**
+**[Download 1.3.1](PoseKit_PlayerBody_Bridge-1.3.1.zip?raw=true)**
 
 ## Features
 - PoseKit poses on your body's own hands
@@ -11,6 +11,7 @@ Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand 
 - Optional tan gloves, blended into your arms, with any PoseKit skin, Sausage Fingers or Red Sausages
 - Hand cursors, on or off
 - Picture menus for bodies and gloves
+- Remembers your body and gloves
 - Better second-hand, magazine and attachment grabs
 
 ## Gallery
@@ -59,7 +60,7 @@ Equip a player body, then open the wrist menu > **Body**. Click the body or skin
 | Tan gloves | Off | Wears the gloves over your body |
 | Skin | | PoseKit glove skin, Sausage Fingers or Red Sausages |
 | Hand cursors | On | Shows the hand spheres |
-| Steady wrist | On | Pistol magazines don't turn your wrist |
+| Keep avatar | On | Puts your body back on after a restart |
 
 More options: `BepInEx/config/h3vr.posekitbridge.cfg`
 
