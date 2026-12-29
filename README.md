@@ -2,7 +2,7 @@
 
 Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand poses work on the hands of [H3MP](https://thunderstore.io/c/h3vr/p/VIP/H3MP/) custom player bodies.
 
-**[Download 1.2.7](PoseKit_PlayerBody_Bridge-1.2.7.zip?raw=true)**
+**[Download 1.3.0](PoseKit_PlayerBody_Bridge-1.3.0.zip?raw=true)**
 
 ## Features
 - PoseKit poses on your body's own hands
@@ -10,8 +10,16 @@ Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand 
 - Items without a pose use the game's normal grip
 - Optional tan gloves, blended into your arms, with any PoseKit skin, Sausage Fingers or Red Sausages
 - Hand cursors, on or off
+- Picture menus for bodies and gloves
+- Better second-hand, magazine and attachment grabs
 
 ## Gallery
+
+### Body and glove menus
+![Picking a body and gloves](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/menus.gif)
+
+### Body hands
+![Passing a shell between hands](https://raw.githubusercontent.com/personthe/PoseKit-PlayerBody-Bridge/main/gallery/body-hands.gif)
 
 ### Posed hands
 | | |
@@ -43,7 +51,7 @@ Turned off, they only appear when you overreach.
 ![Body menu before and after](https://i.imgur.com/M49R0Fg.png)
 
 ## Use
-Equip a player body, then open the wrist menu > **Body**.
+Equip a player body, then open the wrist menu > **Body**. Click the body or skin name for pictures.
 
 | Setting | Default | |
 | --- | --- | --- |
