@@ -2,7 +2,7 @@
 
 Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand poses work on the hands of [H3MP](https://thunderstore.io/c/h3vr/p/VIP/H3MP/) custom player bodies.
 
-**[Download 1.3.1](PoseKit_PlayerBody_Bridge-1.3.1.zip?raw=true)**
+**[Download 1.3.3](PoseKit_PlayerBody_Bridge-1.3.3.zip?raw=true)**
 
 ## Features
 - PoseKit poses on your body's own hands
