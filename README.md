@@ -4,6 +4,7 @@ Makes [PoseKit](https://thunderstore.io/c/h3vr/p/LionHeartChip/PoseKit/)'s hand 
 
 ## Features
 - PoseKit poses on your body's own hands
+- Fingers rest on what you hold instead of going into it
 - Each body keeps its own hand size and sleeves
 - Items without a pose use the game's normal grip
 - Optional tan gloves, blended into your arms, with any PoseKit skin, Sausage Fingers or Red Sausages
