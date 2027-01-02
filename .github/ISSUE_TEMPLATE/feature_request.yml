@@ -1,0 +1,47 @@
+name: "💡 Feature request"
+description: Suggest an idea
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Answer in your own words. Boxes with a red * are needed, the rest are up to you.
+        Give it a short title too, like **"Save gloves for each body"**.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like the mod to do?
+      placeholder: "Example: remember different gloves for each body."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What's annoying or missing right now?
+      placeholder: "Example: I have to change gloves every time I switch bodies."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is it about?
+      options:
+        - Hand poses
+        - Grabbing and holding
+        - Gloves and skins
+        - Body and glove menus
+        - Hand cursors
+        - Multiplayer
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Pictures or clips
+      description: Drag files into this box.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?

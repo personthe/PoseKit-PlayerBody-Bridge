@@ -1,0 +1,90 @@
+name: "🐛 Bug report"
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Answer in your own words. Boxes with a red * are needed, skip any others you don't know.
+        Give it a short title too, like **"Fingers go through the grip on Latla"**.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      placeholder: "Example: the left hand floats off the handguard."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing?
+      description: The steps that make it happen, so I can try it too.
+      placeholder: |
+        1. Picked the Latla body
+        2. Turned on tan gloves
+        3. Held an AK with both hands
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+      placeholder: "Example: the hand should sit on the handguard."
+  - type: textarea
+    id: media
+    attributes:
+      label: Video or screenshot
+      description: Drag a file into this box. A short clip of your hands helps most.
+  - type: input
+    id: body
+    attributes:
+      label: Which player body?
+      description: Its name, and who made it.
+      placeholder: "Example: Latla, by Sora101Ven"
+    validations:
+      required: true
+  - type: dropdown
+    id: hands
+    attributes:
+      label: Which hands?
+      options:
+        - The body's own hands
+        - Tan gloves
+        - Sausage Fingers or Red Sausages
+        - Another PoseKit skin
+        - All of them
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: What were you holding?
+      placeholder: "Example: AKM with a foregrip, or nothing"
+  - type: dropdown
+    id: multiplayer
+    attributes:
+      label: Were you in multiplayer?
+      options:
+        - "No"
+        - Yes, I was hosting
+        - Yes, I joined someone
+  - type: input
+    id: versions
+    attributes:
+      label: Mod versions
+      description: The Bridge, PoseKit and H3MP. Your mod manager shows them.
+      placeholder: "Example: Bridge 1.3.4, PoseKit 0.2.8, H3MP 1.14.1"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Headset and controllers
+      placeholder: "Example: Quest 3 with Virtual Desktop"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Drag `BepInEx/LogOutput.log` from your mod manager's profile folder into this box. It also lists your other mods.
+        Grab it before you start the game again, or it gets replaced.
